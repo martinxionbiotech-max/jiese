@@ -5,7 +5,9 @@ import EvidenceSummary from "../../../shared/components/EvidenceSummary.astro";
 import { getCollection, render } from 'astro:content';
 import { MAIN_SITE_URL, DATA_SITE_URL } from "../../../shared/config/config";
 import researchIndex from "../../../shared/data/research-index.json";
+import questionRefs from "../../../shared/data/question-refs.json";
 const researchIndexMap: Record<string, any> = researchIndex;
+const questionRefMap: Record<string, string[]> = questionRefs as any;
 
 export async function getStaticPaths() {
   const questions = await getCollection('questions');
@@ -172,6 +174,29 @@ const faqLd = {
       </ul>
     </>
   )}
+
+  {(() => {
+    const refs = questionRefMap[q.data.question_id] ?? [];
+    if (!refs.length) return null;
+    return (
+      <>
+        <h2>Selected studies</h2>
+        <p>Primary studies behind the topics cited above:</p>
+        <ul>
+          {refs.map((r) => {
+            const x = researchIndexMap[r] ?? {};
+            const href = x.doi ? `https://doi.org/${x.doi}` : x.pmid ? `https://pubmed.ncbi.nlm.nih.gov/${x.pmid}/` : `${DATA_SITE_URL}/research/${r}/`;
+            return (
+              <li>
+                <a href={href} rel="noopener">{x.title ?? r.replaceAll("-", " ")}</a>
+                {x.year ? ` (${x.year})` : ""}
+              </li>
+            );
+          })}
+        </ul>
+      </>
+    );
+  })()}
 
   <p class="note">This platform provides educational information, not medical advice,
   diagnosis, or treatment.</p>
