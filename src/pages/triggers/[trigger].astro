@@ -31,6 +31,8 @@ const url = `${MAIN_SITE_URL}/triggers/${t.data.trigger_id}/`;
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
+  author: { "@type": "Organization", name: "SelfControlAtlas", url: "https://selfcontrolatlas.com" },
+  publisher: { "@type": "Organization", name: "SelfControlAtlas", url: "https://selfcontrolatlas.com" },
   headline: `${t.data.title} — a reported trigger`,
   description: t.data.description,
   datePublished: t.data.last_updated,

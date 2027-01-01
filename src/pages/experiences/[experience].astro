@@ -52,6 +52,8 @@ const url = `${MAIN_SITE_URL}/experiences/${exp.data.experience_id}/`;
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
+  author: { "@type": "Organization", name: "SelfControlAtlas", url: "https://selfcontrolatlas.com" },
+  publisher: { "@type": "Organization", name: "SelfControlAtlas", url: "https://selfcontrolatlas.com" },
   headline: exp.data.title,
   description: expDescription,
   datePublished: exp.data.last_updated,

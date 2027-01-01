@@ -1,0 +1,66 @@
+---
+import BaseLayout from "../../../shared/components/BaseLayout.astro";
+import { MAIN_SITE_URL } from "../../../shared/config/config";
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  name: "Accessibility — How This Site Is Built to Be Readable",
+  url: `${MAIN_SITE_URL}/accessibility/`,
+  description: "How SelfControlAtlas is built for keyboard, screen reader, low-bandwidth and low-vision readers, what is tested, and how to report an accessibility problem.",
+  isPartOf: { "@type": "WebSite", name: "Porn Recovery Knowledge Platform", url: MAIN_SITE_URL },
+};
+---
+<BaseLayout
+  siteTitle="Porn Recovery Knowledge Platform"
+  siteUrl={MAIN_SITE_URL}
+  title="Accessibility — How This Site Is Built to Be Readable"
+  description="How SelfControlAtlas is built for keyboard, screen reader, low-bandwidth and low-vision readers, what is tested, and how to report an accessibility problem."
+  canonical="/accessibility/"
+  jsonLd={jsonLd}
+  breadcrumbs={[{ name: "Home", url: "/" }, { name: "Accessibility", url: "/accessibility/" }]}
+>
+  <h1>Accessibility</h1>
+  <p class="lede">This site is a plain, static website. This page explains what we do to keep it
+  usable for people using keyboards, screen readers, zoom, high contrast, or a slow connection —
+  and what we have not tested.</p>
+
+  <h2>Our approach</h2>
+  <ul>
+    <li><strong>One column, one main landmark.</strong> Every page has a skip-to-content link,
+    a single main region, one H1, and headings in order.</li>
+    <li><strong>Keyboard first.</strong> Menus, in-page links and form controls are reachable and
+    operable by keyboard. We do not rely on hover-only menus or drag gestures.</li>
+    <li><strong>Readable defaults.</strong> Body text is high contrast against the background,
+    lines are not justified, and text is not set in images.</li>
+    <li><strong>No autoplay, no flashing.</strong> There is no audio, no video autoplay, no moving
+    carousel, and no flashing content.</li>
+    <li><strong>No account required.</strong> No signing in, no CAPTCHA, and no time limit on
+    reading or on the browser-local tools.</li>
+    <li><strong>Browser-local tools</strong> (the trigger journal) stay in your own browser and
+    work offline; they do not send or store data on a server.</li>
+  </ul>
+
+  <h2>What we have checked</h2>
+  <p>Pages are built from the same template with semantic landmarks and labels, and the HTML is
+  reviewed for heading order, link text and form labels before release. The site is static HTML
+  with one small stylesheet, so it works on low-bandwidth connections and older devices. Images
+  carry alt text.</p>
+
+  <h2>What we have not confirmed</h2>
+  <p>This is a small, independent project. We have not carried out a formal audit against
+  WCAG 2.2 AA, and we cannot promise that every screen reader or assistive technology handles
+  every page identically. If something blocks you, that is a defect worth fixing — please tell
+  us.</p>
+
+  <h2>Reporting an accessibility problem</h2>
+  <p>Use the <a href="/contact/">contact page</a> or open an issue in the
+  <a href="https://github.com/martinxionbiotech-max/jiese/issues">project issue tracker</a>. Include
+  the page URL, what you were trying to do, what went wrong, and the browser or assistive
+  technology you use. We will treat it as a bug report and confirm back what changed.</p>
+
+  <h2>Adjusting the page</h2>
+  <p>Browser zoom, text-only zoom and your operating system's high-contrast and reduced-motion
+  settings are honoured. If you need a different presentation, the page is plain HTML and reads
+  in reader mode in modern browsers.</p>
+</BaseLayout>

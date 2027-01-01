@@ -38,6 +38,8 @@ const url = `${MAIN_SITE_URL}/patterns/${p.data.pattern_id}/`;
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
+  author: { "@type": "Organization", name: "SelfControlAtlas", url: "https://selfcontrolatlas.com" },
+  publisher: { "@type": "Organization", name: "SelfControlAtlas", url: "https://selfcontrolatlas.com" },
   headline: p.data.title,
   description: p.data.observed_pattern,
   datePublished: p.data.last_updated,
@@ -70,6 +72,10 @@ const jsonLd = {
   <h2>Observed Pattern</h2>
   <p>{p.data.observed_pattern}</p>
   <Content />
+
+  {supportingExperiences.length < 3 && (
+    <p class="note"><strong>Provisional pattern.</strong> Fewer than three supporting records are currently linked in the dataset, so treat this page as a provisional observation rather than an established community pattern.</p>
+  )}
 
   {supportingExperiences.length > 0 && (
     <>

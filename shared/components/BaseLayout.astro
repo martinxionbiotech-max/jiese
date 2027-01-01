@@ -1,7 +1,8 @@
 ---
 import "../styles/design-tokens.css";
 import { MAIN_SITE_URL, DATA_SITE_URL } from "../config/config";
-const OPERATOR_INFO = "{OPERATOR-INFO}";
+import seoDescriptions from "../data/seo-descriptions.json";
+const OPERATOR_INFO = "the SelfControlAtlas editorial team";
 interface Props {
   siteTitle: string;
   siteUrl: string;
@@ -39,26 +40,51 @@ const { siteTitle, siteUrl, title, description = "", canonical, jsonLd,
 const canonicalUrl = canonical
   ? (canonical.startsWith("http") ? canonical : siteUrl + canonical)
   : siteUrl + Astro.url.pathname;
+// Title: drop the brand suffix when the full title exceeds 60 chars (keeps the readable part).
+const cleanTitle = (() => {
+  let t = title;
+  if (t.length > 60) {
+    const b = t.replace(/\s*[|—–-]\s*Porn Recovery Knowledge Platform\s*$/, "").trim();
+    if (b.length > 0 && b.length <= 60) t = b;
+  }
+  if (t.length < 30) {
+    const short = `${t} — SelfControlAtlas`;
+    if (short.length <= 60) return short;
+  }
+  return t;
+})();
+// Description: keep the SERP window 140–155; cut at a sentence or word boundary when longer.
+const descriptionOverride = (seoDescriptions as Record<string, string>)[Astro.url.pathname];
+const cleanDescription = (descriptionOverride || description).replace(/\s+/g, " ").trim();
+const metaDescription = (() => {
+  if (cleanDescription.length <= 155) return cleanDescription;
+  const cut = cleanDescription.slice(0, 155);
+  const pos = Math.max(cut.lastIndexOf(". "), cut.lastIndexOf("? "), cut.lastIndexOf("! "));
+  if (pos >= 120) return cut.slice(0, pos + 1).trim();
+  const sp = cut.lastIndexOf(" ");
+  return cut.slice(0, sp).replace(/[.,;:—–-]$/, "") + ".";
+})();
+const pageOgImage = ogImage || `${siteUrl}/images/hero-home.webp`;
 ---
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{title}</title>
-    {description && <meta name="description" content={description} />}
+    <title>{cleanTitle}</title>
+    {metaDescription && <meta name="description" content={metaDescription} />}
     {!noCanonical && <link rel="canonical" href={canonicalUrl} />}
     <meta name="robots" content={noindex ? "noindex,follow" : "index,follow"} />
     <link rel="icon" type="image/png" href="/favicon.png" />
-    <meta property="og:title" content={title} />
+    <meta property="og:title" content={cleanTitle} />
     <meta property="og:type" content={ogType} />
     <meta property="og:url" content={canonicalUrl} />
-    {description && <meta property="og:description" content={description} />}
-    {ogImage && <meta property="og:image" content={ogImage} />}
+    {metaDescription && <meta property="og:description" content={metaDescription} />}
+    <meta property="og:image" content={pageOgImage} />
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content={title} />
-    {description && <meta name="twitter:description" content={description} />}
-    {ogImage && <meta name="twitter:image" content={ogImage} />}
+    <meta name="twitter:title" content={cleanTitle} />
+    {metaDescription && <meta name="twitter:description" content={metaDescription} />}
+    <meta name="twitter:image" content={pageOgImage} />
     {alternates.map((a) => (
       <link rel="alternate" hreflang={a.lang} href={a.href} />
     ))}
@@ -89,6 +115,7 @@ const canonicalUrl = canonical
       : jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
   </head>
   <body>
+    <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
       <div class="container header-inner">
         <a href="/" class="brand"><img src="/logo-header.png" alt={siteTitle} class="brand-logo" width="210" height="36" />{siteTitle}</a>
@@ -114,7 +141,7 @@ const canonicalUrl = canonical
         ))}
       </nav>
     )}
-    <main class="container"><slot /></main>
+    <main id="main" class="container"><slot /></main>
     <footer class="site-footer">
       <div class="container">
         <p>This site provides educational information about problematic
@@ -132,12 +159,15 @@ const canonicalUrl = canonical
           <a href="/terms/">Terms</a> ·
           <a href="/cookie-policy/">Cookie Policy</a> ·
           <a href="/advertising-disclosure/">Advertising Disclosure</a> ·
-          <a href="/crisis-resources/">Crisis Resources</a>
+          <a href="/crisis-resources/">Crisis Resources</a> ·
+          <a href="/accessibility/">Accessibility</a>
         </nav>
         {lastUpdated && <p class="meta">Last updated: {lastUpdated}</p>}
       </div>
     </footer>
     <style>
+      .skip-link { position: absolute; left: -9999px; top: 0; background: #fff; color: #111; padding: 8px 12px; z-index: 100; }
+      .skip-link:focus { left: 8px; top: 8px; }
       .site-header { background: var(--color-primary); }
       .header-inner { display: flex; align-items: center; gap: var(--space-5);
         padding: 12px 16px; flex-wrap: wrap; }

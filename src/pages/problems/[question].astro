@@ -20,7 +20,10 @@ const experiences = await getCollection('experiences');
 const q = questions.find((x) => x.data.question_id === question);
 
 const experienceMap = new Map(experiences.map((e) => [e.data.experience_id, e]));
-const relatedExperiences = q.data.related_experiences.map((id) => experienceMap.get(id)).filter(Boolean);
+// Prefer real records whose own related_questions point at this question; never synthetic examples.
+const relatedExperiences = experiences
+  .filter((e) => e.data.privacy_status !== "synthetic" && e.data.related_questions.includes(q.data.question_id))
+  .slice(0, 4);
 
 const { Content } = await render(q);
 
@@ -38,12 +41,14 @@ const STRENGTH_LABELS = {
 
 const faqLd = {
   "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: [{
+  "@type": "QAPage",
+  mainEntity: {
     "@type": "Question",
     name: q.data.title,
+    text: q.data.title,
+    answerCount: 1,
     acceptedAnswer: { "@type": "Answer", text: q.data.short_answer },
-  }],
+  },
 };
 ---
 <BaseLayout

@@ -29,6 +29,8 @@ const url = `${MAIN_SITE_URL}/strategies/${s.data.strategy_id}/`;
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
+  author: { "@type": "Organization", name: "SelfControlAtlas", url: "https://selfcontrolatlas.com" },
+  publisher: { "@type": "Organization", name: "SelfControlAtlas", url: "https://selfcontrolatlas.com" },
   headline: s.data.title,
   description: s.data.description,
   datePublished: s.data.last_updated,
