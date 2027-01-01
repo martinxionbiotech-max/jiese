@@ -24,3 +24,5 @@ last_updated: "2026-10-04"
 General internet use — aimless browsing, following links, or long unfocused device sessions — is named by some community members as a context in which urges appear, often after drifting toward content they did not intend to seek out.
 
 These are personal observations. Members commonly report that using the internet with a specific purpose, and setting time limits in advance, reduced the drift toward triggering content. No causal relationship is established.
+
+Following links without a purpose, browsing aimlessly, or spending a long unplanned session on a device can lead to encountering triggering content or drifting toward urges. Ten accounts describe using the internet for a specific purpose, setting a time limit before beginning, keeping devices out of private spaces during risky hours, and switching to an offline activity when browsing feels unfocused. Evidence here comes from personal observations, and causation remains unproven.

@@ -21,3 +21,5 @@ last_updated: "2026-10-04"
 A structured schedule means planning the day in advance to reduce the open, unstructured time where urges tend to appear. Community members often describe evenings and weekends — when structure drops away — as high-risk, and planning activities for those windows as helpful.
 
 This is a community-reported strategy. Direct research is limited. Members note that scheduling works best when it is realistic and includes rest, since over-scheduling can add stress and backfire.
+
+Planning the day ahead can mean blocking out free time, reserving high-risk windows such as evenings and weekends for specific activities, and building routines around sleep, work, and exercise. Keeping a short list of quick alternatives for open gaps was also described as part of the plan. Research on scheduling for PPU is itself limited, and members stress realism and flexibility: planning takes effort, while over-scheduling can add stress for some people.

@@ -21,3 +21,5 @@ last_updated: "2026-10-04"
 Social accountability means telling someone you trust and checking in with them regularly. Community members often describe secrecy as part of the problem, and sharing as a way to reduce it and gain support.
 
 This is a community-reported strategy. Social support has broader evidence for helping behavior change, but direct research on accountability specifically for problematic pornography use is limited. Members note that it depends on finding someone trustworthy and non-judgmental, which is not available to everyone.
+
+Social accountability can involve confiding in a trusted friend, partner, or family member, arranging regular check-ins, joining a recovery group or online community, and sharing both slips and successes openly. The reported purpose is to reduce secrecy and add external support. Broader evidence exists for social support in behavior change, though direct research on accountability for PPU remains limited; finding a trustworthy, non-judgmental person is not possible for everyone, and fear of judgment was named as a barrier.

@@ -22,3 +22,5 @@ last_updated: "2026-10-04"
 Walking is one of the simplest strategies people report: when an urge appears, they leave the room and take a short walk. The change of scene and the movement are described as helping the urge pass.
 
 This is a community-reported strategy, not an evidence-based treatment. Members commonly note that walking works best as a way to interrupt the moment, especially when alone, bored, or stressed, and that it is easiest when it requires no special equipment or planning.
+
+A short walk can involve leaving the house, heading to a public place for a change of environment, using a daily walk as structure, or pairing movement with a call to someone. Members noted that no special equipment or planning is needed, making it easiest to try when alone, bored, or stressed; the main value lies in changing the immediate situation. Little direct research examines walking as a problematic pornography use strategy, and members note that it does not address underlying patterns on its own.

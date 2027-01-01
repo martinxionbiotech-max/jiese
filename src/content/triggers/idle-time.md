@@ -24,3 +24,5 @@ last_updated: "2026-10-04"
 Idle time is unstructured free time with nothing planned. Some community members describe urges as appearing most often in these open gaps, when attention has no clear place to go.
 
 These are personal observations. Members commonly report that planning idle time in advance — even loosely — and keeping a short list of quick alternatives reduced how often an empty stretch turned into use.
+
+Unplanned gaps in a day, days off or holidays, and periods of waiting without a clear task are the idle-time settings described, leaving attention without a clear direction. Nine accounts link these open stretches to urges and point to filling them with activities arranged ahead, keeping quick alternatives handy, scheduling even loosely, or moving to a shared or public place when idle time appears. These are personal observations rather than proof of a causal relationship.

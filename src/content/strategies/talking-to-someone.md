@@ -21,3 +21,5 @@ last_updated: "2026-10-04"
 Talking to someone means reaching out to another person — a friend, family member, or support group — when an urge appears or when difficult feelings build. Community members often describe isolation and secrecy as part of what makes urges harder to resist, and contact as a way to break that.
 
 This is a community-reported strategy. Social support has broader evidence, but direct research on this specific approach for problematic pornography use is limited. It depends on having someone available and trustworthy, which is not the case for everyone.
+
+Reaching out can take the form of calling or messaging a friend, saying what is happening in the moment, arranging for a trusted person to be available during risky times, or talking through difficult feelings. The reported effect is breaking isolation and reducing the secrecy around use instead of acting on the urge. Social support has wider research backing, while this particular approach has little direct evidence about its use for PPU; availability and trust are not guaranteed, and it does not replace professional help when needed.

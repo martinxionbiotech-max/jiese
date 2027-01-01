@@ -21,3 +21,5 @@ last_updated: "2026-10-04"
 Environment change means deliberately altering the physical or social setting to reduce the conditions where urges appear. Community members describe moving devices to shared spaces, spending more time in public, or changing how a room is used.
 
 This is a community-reported strategy. Direct research is limited. Members note that environment change works by reducing opportunity and convenience rather than by removing the urge, and that some environments — such as living alone — are difficult to change.
+
+Changing the physical or social setting is the core idea behind environment change: moving devices into shared spaces, rearranging a room or workspace, spending more time in public, or reducing time in specific settings tied to urges. These adjustments are described as lowering opportunity and convenience rather than eliminating the urge itself. Although widely mentioned by members, research specifically on this approach remains scarce, and members note that only controllable surroundings can be altered—living alone being one hard example.

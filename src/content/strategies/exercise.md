@@ -22,3 +22,5 @@ last_updated: "2026-10-04"
 Exercise is physical activity used deliberately. In recovery communities, it is one of the most commonly mentioned ways of responding to an urge: people describe going for a walk or run, or working out, as a way to change the moment and let the urge pass.
 
 Exercise is not presented here as a cure. What members report is that moving the body helped them step out of an urge, particularly when the urge was tied to stress, boredom, or frustration. Research supports exercise generally for mood and stress, but direct study of exercise as a treatment for problematic pornography use is limited.
+
+A short run, a walk, a gym session, or a structured training routine can act as an immediate response to an urge or as part of daily structure. Reported uses included movement to release tension, shift attention, and change the immediate situation, often as a planned alternative during high-risk times. Sparse research directly addresses exercise for PPU, even though physical activity has broader evidence for mood and stress; members also note that results vary and that short-term relief may not alter the underlying pattern.

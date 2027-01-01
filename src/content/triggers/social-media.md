@@ -24,3 +24,5 @@ last_updated: "2026-10-04"
 Social media is a set of apps and feeds that many community members name as a place where they encounter content that starts or strengthens an urge. This often happens during long, passive scrolling, particularly late at night.
 
 Members report that the content they see on feeds — even when not explicit — can be enough to begin a chain that leads toward pornography use. These are observations from personal reports; no causal link is established. Practical steps like muting accounts, reducing pre-bed scrolling, and using time limits are commonly mentioned as ways people reduced exposure.
+
+Long, passive scrolling—especially late at night—is a common social-media pattern, alongside unexpected suggestive or sexualized content and extended use of short-form video apps. Thirteen accounts name these situations as places where urges begin or strengthen, even when feed content is not explicit. Reported steps include cutting feed time before bed, unfollowing or muting triggering accounts, switching activities when a feed feels risky, and setting app or screen-time limits. No causal link is established, and the observations remain personal.

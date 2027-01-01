@@ -24,3 +24,5 @@ last_updated: "2026-10-04"
 Insomnia means difficulty falling asleep, staying asleep, or sleeping well. Community members sometimes describe lying awake at night as a moment when urges feel stronger and harder to resist.
 
 These reports are personal, and the relationship between sleep and urges is not established. A common theme in what members share is that changing the environment — keeping the phone elsewhere, getting up and doing something calm — is described as more useful than staying in bed while the urge builds.
+
+Difficulty falling asleep, waking in the middle of the night, and irregular or shifted sleep schedules are the contexts described in nine accounts. Lying awake was said to make urges feel stronger and harder to resist. Reported steps include placing a phone in another room or out of reach, getting up to do something calm instead of staying in bed frustrated, keeping a consistent wind-down routine, and discussing ongoing sleep problems with a professional. Because the link between sleep and urges is not established, the evidence remains uncertain.

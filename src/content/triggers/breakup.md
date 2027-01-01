@@ -24,3 +24,5 @@ last_updated: "2026-10-04"
 A breakup is the end of a relationship, and some community members describe the period that follows as one of stronger urges, often connected to sadness, loneliness, or a wish to escape painful feelings.
 
 These are personal reports, not evidence. Members commonly describe keeping basic routines, leaning on supportive people, and being patient with themselves as helpful during this period, and several note that persistent or overwhelming sadness was a reason they sought professional support.
+
+The period after a relationship ends can bring loneliness, sadness, and more time alone, and seven reports describe stronger urges in that setting. Members spoke of giving themselves time rather than expecting immediate recovery, leaning on friends or family, and maintaining routines and structure during emotional lows. When sadness felt overwhelming or prolonged, seeking support was also described as a step. These personal accounts cannot establish causation, so certainty is limited.

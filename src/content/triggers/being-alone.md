@@ -24,3 +24,5 @@ last_updated: "2026-10-04"
 Being alone, especially at home with a phone or computer nearby, is one of the situations most frequently mentioned in recovery communities. Members often describe privacy as lowering the barriers that would otherwise stop an urge.
 
 These are personal observations, not proof. A recurring theme is that changing the physical situation — leaving the room, moving to a public place, or keeping devices in shared areas — is described as more effective than relying on willpower alone during private time.
+
+Time at home with a phone or computer nearby is one of the most frequently mentioned situations, alongside having a room to oneself, long stretches without others, and travel away from home. Fourteen reports describe privacy as lowering the barriers that would normally stop an urge, with reported responses ranging from leaving for a public place and keeping devices in shared areas to planning specific activities and reaching out to someone. These accounts are observations rather than proof, so the question remains open.

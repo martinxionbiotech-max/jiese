@@ -21,3 +21,5 @@ last_updated: "2026-10-04"
 Leaving the room is a simple physical strategy: when an urge appears, the person gets up and walks out of the space, moving to a public or shared area or outside. The change of environment is described as interrupting the automatic chain that leads to use.
 
 This is a community-reported strategy. Direct research is limited. Members commonly report it as most effective when used early, before the urge has built, and note that it is harder to apply late at night when leaving is less natural.
+
+Standing up and walking out, moving to a public or shared area, or going outside for a few minutes are simple ways to change the setting when an urge appears. Community members commonly described using the move early, before the urge built, because leaving can interrupt the automatic chain toward use. Research into this technique is scarce, and its reach is narrow: leaving is harder when it is not possible, such as late at night.

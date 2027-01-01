@@ -24,3 +24,5 @@ last_updated: "2026-10-04"
 Dating and dating apps are named by some community members as a context that can lead toward pornography use, whether through the apps themselves or through the feelings of anticipation and nervousness around dating.
 
 These are personal observations. Members commonly report that noticing whether specific apps reliably precede urges — and setting limits on late-night app use — helped them reduce the chain from dating-related feelings to pornography use.
+
+Anticipation before or after a date, feelings of nervousness or hope, and the use of dating or hookup apps are the main contexts described. Six accounts connect dating with urges or slips, and mention watching whether particular apps reliably precede urges, limiting late-night app use, concentrating on in-person interaction, and being honest about what an app is used for. Personal observations leave certainty limited, and established findings are still lacking.

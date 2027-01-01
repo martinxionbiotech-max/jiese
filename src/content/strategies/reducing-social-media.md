@@ -21,3 +21,5 @@ last_updated: "2026-10-04"
 Reducing social media means cutting down or curating social media use to reduce exposure to content that precedes urges. Community members often describe passive scrolling — especially late at night — as a path that leads toward pornography use.
 
 This is a community-reported strategy. Direct research is limited. Members note that the goal is not necessarily to remove social media entirely, since it can also be a source of support, but to reduce the specific exposure that reliably precedes urges.
+
+Curating feeds by deleting or limiting certain apps, unfollowing or muting accounts that surface triggering content, and setting app timers or scheduled breaks is one reported approach. Replacing scrolling with offline activities was another, directed at the exposure that reliably precedes urges rather than at removing social media entirely. Recovery communities mention the approach often, though research specific to reducing social media for PPU is limited; social media can also provide support, so the aim is reducing triggering exposure rather than total removal.

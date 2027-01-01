@@ -22,3 +22,5 @@ last_updated: "2026-10-04"
 Sleep hygiene means the habits that support consistent, restful sleep. Community members often describe improving their sleep — keeping phones out of the bedroom, keeping a regular schedule, winding down deliberately — as reducing the late-night windows when urges felt strongest.
 
 This is a community-reported strategy. Good sleep habits have broad general evidence for health and mood, but direct study of sleep hygiene as a strategy for problematic pornography use is limited. Its value is indirect: it reduces tiredness and the unstructured, screen-heavy hours where many people describe urges.
+
+Good sleep habits in this context include a regular sleep and wake schedule, leaving phones and screens outside the bedroom, reducing late-day caffeine, and following a consistent wind-down routine. The reported value is indirect: restful sleep and reduced tiredness may shrink the late-night windows when urges feel strongest, rather than addressing an urge directly. Evidence for these habits is broad in relation to health and mood, while sleep hygiene itself has received little direct research in PPU.

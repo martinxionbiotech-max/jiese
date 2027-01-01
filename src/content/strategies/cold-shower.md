@@ -20,3 +20,5 @@ last_updated: "2026-10-04"
 A cold shower is a short, deliberately uncomfortable physical reset. Some community members describe taking a brief cold shower, or splashing cold water on their face, as a way to interrupt a strong urge by changing physical state suddenly.
 
 This is a community-reported strategy with essentially no direct research for problematic pornography use. Its effect is anecdotal and may simply be a strong form of distraction. Members describe it as most useful in the moment rather than as a long-term solution.
+
+An intense urge is sometimes met with a brief cold shower, or a quicker splash of cold water on the face, described by members as a sudden physical reset. The reported aim is to interrupt attention through a sharp change in physical sensation, with nighttime, frustration, and being alone named among related triggers. Essentially no direct scientific research covers cold showers for PPU; the effect is anecdotal and may amount to distraction, which community descriptions place in the immediate moment rather than as a long-term solution.

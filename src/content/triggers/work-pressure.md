@@ -24,3 +24,5 @@ last_updated: "2026-10-04"
 Work pressure refers to deadlines, workload, or stress from a job. Some community members describe urges as showing up more often when work feels overwhelming or out of control.
 
 These are personal reports, not evidence of causation. Members commonly report that small, deliberate breaks and breaking work into smaller steps helped them avoid reacting to stress with pornography, though what works varies widely from person to person.
+
+Heavy workloads and deadlines, a demanding workplace, and feeling behind or overwhelmed are the work-pressure situations described in nine accounts. People mentioned taking short deliberate breaks instead of reacting immediately, breaking large tasks into smaller pieces, separating work from rest where possible, and speaking with a colleague or supervisor about the load. The material is personal; no causal link is established, and members noted that what works varies widely from person to person.
